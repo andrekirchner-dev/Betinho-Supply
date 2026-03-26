@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* ─── Custom scrollbar ─────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #18181b; }
+::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #52525b; }
+
+/* ─── Selection ────────────────────────────────────────────── */
+::selection { background: #facc15; color: #000; }
+
+/* ─── Body ─────────────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+body { background-color: #09090b; color: #fff; }
+
+/* ─── Focus ────────────────────────────────────────────────── */
+:focus-visible { outline: 2px solid #facc15; outline-offset: 2px; }
+
+/* ─── Number input ─────────────────────────────────────────── */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type='number'] { -moz-appearance: textfield; }
